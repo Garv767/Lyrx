@@ -3,7 +3,12 @@
   "name": "Lyrx",
   "version": "1.0",
   "key": "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAoPX6UlMiAAF5JfthSWCfmlZ0AIwjqfc6VAngkD9aHc3PX01fBudcYtKYke3Xy1fW1+CkXGo9oij9+2ni47N7dTJaXI93jbaGaJwTa0JaJ+5VwSjkNiiiODC8dW9enRuAurRu6HpwRKJpF/HNO0YwijXT/k4to7EQRlMcqsieByjq3Nn9X2Z4UsSSeJW2xQjThljDtln9HfmJ0ysu5daAMnG2tRqZPJ5yv9JBPDRUsgrLhXPvpsD+hkQi7sT6HxYt+BVoNKId3ugj7jQ6GyEAZplP/qUxRR5s2FI3slAWnFRr7En+7ROAYiSP8SDwclSbpi6uFh/FY+fYW68yCduQPQIDAQAB",
-  "permissions": ["identity", "storage"],
+  "permissions": [
+      "identity",
+      "storage",
+      "scripting",
+      "activeTab"
+    ],
   "host_permissions": [
     "https://api.spotify.com/*",
     "https://accounts.spotify.com/*",
