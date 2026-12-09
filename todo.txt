@@ -1,0 +1,6 @@
+remove sdk js
+make icon
+include icon
+better ui
+currently ui is for v big popup, reduce it
+timestamp in player
